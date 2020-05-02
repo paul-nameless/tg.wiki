@@ -38,6 +38,7 @@ What we might not support for 1.0 version:
 - full text search
 - customizations (key bindings, editing name, changing password, email, etc)
 - record video msgs
+- new user registration
 
 
 ## Issues 
