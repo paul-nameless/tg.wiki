@@ -15,8 +15,10 @@
 - [ ] use name highlighted only name, not surname (show nickname insted?)
 - [ ] show number of unread msgs, highligh unread msgs in history with some color
 - [ ] loop idea
-def loop(self):
-    while True:
-        self.events()
-        self.update()
-        self.render()
+  ```
+  def loop(self):
+      while True:
+          self.events()
+          self.update()
+          self.render()
+  ```
