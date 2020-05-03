@@ -6,11 +6,11 @@ Should support telegram but implemented with abstraction in mind
 
 Features:
 
-- List chats
-- Show message history for chat
-- Load history (?), i mean older msgs 
-- Send/Edit/Delete message into chat
-- Open multimedia via external program
+- list chats
+- show message history for chat
+- load history (?), i mean older msgs 
+- send/Edit/Delete(for everybody) message into chat
+- open multimedia via external program
 - create new chat
 - list users (needed to create new chat)
 - listen voice msgs
@@ -25,12 +25,13 @@ Features:
 - animojies (view in mpv but show in chat as text)
 - support muted chats
 - show if it is chat, channel or group
-- edit msg
-- delete msg (for everybody)
 - record audio msgs
+- emojies, animojie are supported, but could be disabled
 - ability to send files, videos, audio, pics, emojies, stickers by text :)
 - show read/unread msgs
 - send typing, sending file, recording audio notification
+- vi keybindings
+- ncurses user interface
 
 What we might not support for 1.0 version:
 
@@ -43,16 +44,10 @@ What we might not support for 1.0 version:
 
 ## Issues 
 
-- vi, emacs keybindings?
-  I think vi keybindings is more appropriate for these.
-- emoji, animoji support?
-  I think we should support this, it's not that hard but maybe we should have ability to disable it?
 - how to record audio\video messages?
   I think we should support recording audio, cause this is what people might use on laptop, but as for me I haven't used video recording at all on laptop. We might leave it for next version.
 - will we support interactions with bots? Maybe later
   What is the problem with it, what do you mean? I think we will have basic support as we'll have chats support.
-- ncurses or readline for user interface?
-  I think we agreed on ncurses
 - Should we share API_KEY and API_HASH with everybody? It is safe?
   We should definitely have ability to let users set their own keys.
   But how is iOS, android, desktop apps implementing this, are they hardcoding it?
