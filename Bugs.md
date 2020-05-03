@@ -1,12 +1,11 @@
 # Bugs
 
-- [ ] fix sent folder not syncing
 - [ ] show time in local time
-- [ ] split big file in subfiles
+- [ ] split big file in sub modules
 - [X] remove flickering
 - [ ] remove stderr from output
 - [ ] chats with new messages do not reorder
-- [ ] terminal-notifier required
+- [ ] terminal-notifier required, add to README
 - [ ] set notify command in config (any notification program can be used)
 - [ ] JK - jump 10 lines up/down
 - [ ] fix color on selected msgs with Alex's setup
