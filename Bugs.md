@@ -1,10 +1,10 @@
 # Bugs
 
-- [ ] show time in local time
+- [X] show time in local time
 - [ ] split big file in sub modules
 - [X] remove flickering
 - [ ] remove stderr from output
-- [ ] chats with new messages do not reorder
+- [X] chats with new messages do not reorder
 - [ ] terminal-notifier required, add to README
 - [ ] set notify command in config (any notification program can be used)
 - [x] JK - jump 10 lines up/down
