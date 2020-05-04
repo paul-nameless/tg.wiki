@@ -7,7 +7,7 @@
 - [ ] chats with new messages do not reorder
 - [ ] terminal-notifier required, add to README
 - [ ] set notify command in config (any notification program can be used)
-- [ ] JK - jump 10 lines up/down
+- [x] JK - jump 10 lines up/down
 - [ ] fix color on selected msgs with Alex's setup
 - [ ] \n in messages are not shown
 - [ ] Add status line (Loading, number of unread msgs, etc)
@@ -21,3 +21,5 @@
           self.update()
           self.render()
   ```
+- [ ] Messaged history not fully loaded when selecting chat for the first time
+- [ ] Messaged history should be preloaded when scrolling up to older messages
