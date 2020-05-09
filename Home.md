@@ -98,3 +98,12 @@ Msgs:
 - ncurses for user interface
 - python +3.5, distribute via PIP
 - optional docker distribution (easier to debug, test, develop)
+
+## Links
+
+Useful links for developers:
+
+- tdlib python wrapper: https://github.com/alexander-akhmetov/python-telegram
+- tdlib official repo: https://github.com/tdlib/td/tree/master/example#python
+- Build tdlib instructions: https://tdlib.github.io/td/build.html?language=Python
+
