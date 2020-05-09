@@ -4,32 +4,30 @@ Should support telegram but implemented with abstraction in mind for other messe
 
 ## Features planned for 1.0 version
 
-- [ ] list chats
-- [ ] show message history for chat
-- [ ] load history (?), i mean older msgs 
+- [X] list chats
+- [ ] show message history for chat, load history (i mean older msgs)
 - [ ] send/Edit/Delete(for everybody) message into chat
-- [ ] open multimedia via external program
+- [X] open multimedia via external program
 - [ ] create new chat
 - [ ] list users (needed to create new chat)
-- [ ] listen voice msgs
-- [ ] view video msgs
-- [ ] view video
-- [ ] view photos
-- [ ] receive msgs
+- [X] listen voice msgs
+- [X] view video msgs
+- [X] view video
+- [X] view photos
+- [X] receive msgs
 - [ ] show number of unread msgs in chat window
 - [ ] show users in current chat/channel/group
 - [ ] basic searching
 - [ ] emojies
 - [ ] animojies (view in mpv but show in chat as text)
 - [ ] support muted chats
+- [ ] support pinned chats
 - [ ] show if it is chat, channel or group
 - [ ] record audio msgs
-- [ ] emojies, animojie are supported, but could be disabled
 - [ ] ability to send files, videos, audio, pics, emojies, stickers by text :)
 - [ ] show read/unread msgs
 - [ ] send typing, sending file, recording audio notification
 - [ ] vi keybindings
-- [ ] ncurses user interface
 
 Features planned for future versions:
 
