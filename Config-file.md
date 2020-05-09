@@ -16,5 +16,5 @@ enc_key = [encryption key for db]
 # if you have problems with invalid linking libraries, you can specify your own path to tdlib
 library_path = /usr/local/Cellar/tdlib/1.6.0/lib/libtdjson.dylib
 # accepts any executable and replaces variable like {title} with correct values
-notify_cmd = /usr/local/bin/terminal-notifier -title "{title}" -subtitle "{subtitle}" -message "{msg}" -appIcon "{icon_path}" -sound default -execute 'kitty @ --to unix:/tmp/kitty focus-tab --no-response -m title:tg'
+notify_cmd = /usr/local/bin/terminal-notifier -title "{title}" -subtitle "{subtitle}" -message "{msg}" -appIcon "{icon_path}" -sound default -execute 'kitty @ --to unix:/path/to/kitty/socket focus-tab --no-response -m title:tg'
 ```
