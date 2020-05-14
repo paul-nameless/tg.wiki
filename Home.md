@@ -23,7 +23,7 @@ Should support telegram but implemented with abstraction in mind for other messe
 - [ ] support muted chats
 - [ ] support pinned chats
 - [ ] show if it is chat, channel or group
-- [ ] record audio msgs
+- [x] record audio msgs
 - [ ] ability to send files, videos, audio, pics, emojies, stickers by text :)
 - [ ] show read/unread msgs
 - [ ] send typing, sending file, recording audio notification
@@ -39,15 +39,10 @@ Features planned for future versions:
 
 ## Issues 
 
-- how to record audio\video messages?
-  I think we should support recording audio, cause this is what people might use on laptop, but as for me I haven't used video recording at all on laptop. We might leave it for next version.
 - will we support interactions with bots? Maybe later
   What is the problem with it, what do you mean? I think we will have basic support as we'll have chats support.
-- Should we share API_KEY and API_HASH with everybody? It is safe?
-  We should definitely have ability to let users set their own keys.
-  But how is iOS, android, desktop apps implementing this, are they hardcoding it?
 - What storage should we use?
-  Sqlite looks like a best choice, it's built in, it's standart, has good performance.
+  Sqlite looks like a best choice, it's built in, it's standard, has good performance.
   It might not allow full text search, need to investigate it, but I think that's our choice.
 
 
