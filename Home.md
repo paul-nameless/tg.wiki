@@ -20,8 +20,8 @@ Should support telegram but implemented with abstraction in mind for other messe
 - [ ] basic searching
 - [ ] emojies
 - [ ] animojies (view in mpv but show in chat as text)
-- [ ] support muted chats
-- [ ] support pinned chats
+- [x] support muted chats
+- [x] support pinned chats
 - [ ] show if it is chat, channel or group
 - [x] record audio msgs
 - [ ] ability to send files, videos, audio, pics, emojies, stickers by text :)
