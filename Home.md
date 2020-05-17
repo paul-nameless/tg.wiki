@@ -5,7 +5,7 @@ Should support telegram but implemented with abstraction in mind for other messe
 ## Features planned for 1.0 version
 
 - [X] list chats
-- [ ] show message history for chat, load history (i mean older msgs)
+- [X] show message history for chat, load history (i mean older msgs)
 - [ ] send/Edit/Delete(for everybody) message into chat
 - [X] open multimedia via external program
 - [ ] create new chat
@@ -15,19 +15,19 @@ Should support telegram but implemented with abstraction in mind for other messe
 - [X] view video
 - [X] view photos
 - [X] receive msgs
-- [ ] show number of unread msgs in chat window
+- [X] show number of unread msgs in chat window
 - [ ] show users in current chat/channel/group
 - [ ] basic searching
-- [ ] emojies
+- [X] emojies
 - [ ] animojies (view in mpv but show in chat as text)
 - [x] support muted chats
 - [x] support pinned chats
 - [ ] show if it is chat, channel or group
 - [x] record audio msgs
-- [ ] ability to send files, videos, audio, pics, emojies, stickers by text :)
-- [ ] show read/unread msgs
+- [X] ability to send files, videos, audio, pics, emojies, stickers by text :)
+- [X] show read/unread msgs
 - [ ] send typing, sending file, recording audio notification
-- [ ] vi keybindings
+- [X] vi keybindings
 
 Features planned for future versions:
 
