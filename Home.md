@@ -25,8 +25,8 @@ Should support telegram but implemented with abstraction in mind for other messe
 - [ ] show if it is chat, channel or group
 - [x] record audio msgs
 - [X] ability to send files, videos, audio, pics, emojies, stickers by text :)
-- [X] show read/unread msgs
-- [ ] send typing, sending file, recording audio notification
+- [ ] show read/unread msgs
+- [X] send typing, sending file, recording audio notification
 - [X] vi keybindings
 
 Features planned for future versions:
@@ -36,28 +36,27 @@ Features planned for future versions:
 - customizations (key bindings, editing name, changing password, email, etc)
 - record video msgs
 - new user registration
-
-## Issues 
-
-- will we support interactions with bots? Maybe later
-  What is the problem with it, what do you mean? I think we will have basic support as we'll have chats support.
-- What storage should we use?
-  Sqlite looks like a best choice, it's built in, it's standard, has good performance.
-  It might not allow full text search, need to investigate it, but I think that's our choice.
+- bot interactions (bot buttons)
 
 
-## Tools
-
-- tdlib wrapper for Telegram API
-- ncurses for user interface
-- python +3.5, distribute via PIP
-
-
-## Links
-
-Useful links for developers:
+## Links for developers
 
 - tdlib python wrapper: https://github.com/alexander-akhmetov/python-telegram
 - tdlib official repo: https://github.com/tdlib/td/tree/master/example#python
 - Build tdlib instructions: https://tdlib.github.io/td/build.html?language=Python
+- gotdlib: https://github.com/Arman92/go-tdlib/blob/master/methods.go
+- airgram, tdlib documentation: https://airgram.io/api-reference/api-methods/setChatNotificationSettings
+- wide character counting: https://github.com/ulfalizer/readline-and-ncurses/blob/master/rlncurses.c
+- emoji and unicode:
+    https://medium.com/@gullevek/python-output-formatting-double-byte-characters-6d6d18d04be3
+    https://stackoverflow.com/questions/54983257/curses-certain-emoji-flags-deform-terminal-output
+- code tdlib doc: https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1_input_message_content.html
+- voice waveforms: https://github.com/tdlib/td/issues/346
+- toggleChatIsMarkedAsUnread: https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1toggle_chat_is_marked_as_unread.html
+- readAllChatMentions: https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1read_all_chat_mentions.html
+- Sources of tg app: http://gitlab.unique-conception.org/sailfish-app/telegra-me/blob/b9e0614d8e4f31b18b176f024223bc76b8e8545b/src/QtTdLibGlobal.cpp
+- Input msgs types: https://core.telegram.org/tdlib/docs/classtd_1_1td__api_1_1_input_message_content.html
+- Python tg sources: https://github.com/alexander-akhmetov/python-telegram/blob/master/telegram/client.py
+- curses doc: https://docs.python.org/3.8/library/curses.html#curses.window.noutrefresh
+
 
