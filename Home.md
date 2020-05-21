@@ -6,7 +6,7 @@ Should support telegram but implemented with abstraction in mind for other messe
 
 - [X] list chats
 - [X] show message history for chat, load history (i mean older msgs)
-- [ ] send/Edit/Delete(for everybody) message into chat
+- [X] send/Edit/Delete(for everybody) message into chat
 - [ ] show replies and reply to msg
 - [X] open multimedia via external program
 - [ ] create new chat
@@ -26,7 +26,7 @@ Should support telegram but implemented with abstraction in mind for other messe
 - [ ] show if it is chat, channel or group
 - [x] record audio msgs
 - [X] ability to send files, videos, audio, pics, emojies, stickers by text :)
-- [ ] show read/unread, seen/unseen msgs
+- [X] show read/unread, seen/unseen msgs
 - [ ] send typing
 - [X] sending file, recording audio notification
 - [X] vi keybindings
