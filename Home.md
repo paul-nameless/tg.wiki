@@ -1,5 +1,3 @@
-# tg
-
 ## TODO
 
 - [ ] get members of chat
