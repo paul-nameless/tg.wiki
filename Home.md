@@ -1,5 +1,6 @@
 ## TODO
 
+- [ ] add ability to delete chat `dd`
 - [ ] get members of chat
   https://github.com/tdlib/td/issues/318
 - [ ] move cursor to last unread msg
