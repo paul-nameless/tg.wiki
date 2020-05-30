@@ -15,7 +15,6 @@
 - [ ] when long msgs, show their tail if not fully fitted in screen
 - [X] show message not download when trying to open
 - [ ] improve voice recording and fix bug on android
-- [ ] show help message on ?
 - [ ] add caption in photos (messages send with photos or is it different?)
 - [X] improve deleting msg, firstly
 - [ ] play voice notes while there is any in current chat
@@ -51,8 +50,6 @@
 - [ ] Add status line (Loading, number of unread msgs, etc)
 - [ ] Messaged history should be preloaded when scrolling up to older messages
 - [ ] add shortcut to open file with given cmd, or choose?
-- [ ] fix bug.txt
-- [ ] if file not downloaded and pressed =l=, show in status msg
 - [ ] secret chats
 - [ ] full text search
 - [ ] customizations (key bindings, editing name, changing password, email, etc)
