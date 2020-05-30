@@ -7,19 +7,20 @@
 - [ ] fix error with writing msg to the last column
   Reproduce steps: send msg with window width
 - [ ] fix delay in escape button
-- [ ] when sending msg and pressed esc, exit
+- [X] when sending msg and pressed esc, exit
 - [ ] check can be deleted for everyone
-- [ ] Support arrow keys, support alt+delete, etc
+- [X] Support arrow keys, 
+- [ ] support alt+delete, etc
 - [ ] Move cursor to the last read (unseen) msg
 - [ ] when long msgs, show their tail if not fully fitted in screen
-- [ ] show message not download when trying to open
+- [X] show message not download when trying to open
 - [ ] improve voice recording and fix bug on android
 - [ ] show help message on ?
 - [ ] add caption in photos (messages send with photos or is it different?)
-- [ ] improve deleting msg, firstly
+- [X] improve deleting msg, firstly
 - [ ] play voice notes while there is any in current chat
   Not sure how to do it correctly, aside of binding to mpv
-  Also, I woud like to see photos and voices just like these
+  Also, I would like to see photos and voices just like these
 - [ ] Add check *can_be_deleted_for_all_users*, *can_be_deleted_only_for_self*
 - [ ] remoe View and Model, it's useless, instead use it as base class
 - [ ] text that is send with photos not shown
