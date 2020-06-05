@@ -4,7 +4,7 @@
 - [ ] get members of chat
   https://github.com/tdlib/td/issues/318
 - [ ] move cursor to last unread msg
-- [ ] fix error with writing msg to the last column
+- [x] fix error with writing msg to the last column
   Reproduce steps: send msg with window width
 - [ ] fix delay in escape button
 - [X] when sending msg and pressed esc, exit
@@ -12,7 +12,7 @@
 - [X] Support arrow keys, 
 - [ ] support alt+delete, etc
 - [ ] Move cursor to the last read (unseen) msg
-- [ ] when long msgs, show their tail if not fully fitted in screen
+- [x] when long msgs, show their tail if not fully fitted in screen
 - [X] show message not download when trying to open
 - [ ] improve voice recording and fix bug on android
 - [ ] add caption in photos (messages send with photos or is it different?)
@@ -21,10 +21,10 @@
   Not sure how to do it correctly, aside of binding to mpv
   Also, I would like to see photos and voices just like these
 - [ ] Add check *can_be_deleted_for_all_users*, *can_be_deleted_only_for_self*
-- [ ] remoe View and Model, it's useless, instead use it as base class
+- [ ] remove View and Model, it's useless, instead use it as base class
 - [ ] text that is send with photos not shown
 - [ ] if screen is too small, show only one pane, instead of 2?
-- [ ] add method viewMessages for all messges, to support standart
+- [ ] add method viewMessages for all messages, to support standard
 - [ ] when sending file to someone, I can't open than this file, though it is marked as downloaded
 - [ ] record and delete tmp voice msgs
 - [ ] fix scrolling down, cursor left on the top
@@ -52,7 +52,7 @@
 - [ ] add shortcut to open file with given cmd, or choose?
 - [ ] secret chats
 - [ ] full text search
-- [ ] customizations (key bindings, editing name, changing password, email, etc)
+- [ ] customization (key bindings, editing name, changing password, email, etc)
 - [ ] bot interactions (bot buttons)
 
 
